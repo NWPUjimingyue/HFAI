@@ -582,8 +582,8 @@ def run_episode(P: Params, method: str, seed: int, psi_alpha=None, learn=None, e
         for b in banks:
             for ci in np.nonzero(b.touched)[0]:
                 if b.det[ci] and s_ep[ci] > 0 and not b.conf[ci]:
-                    llm = np.concatenate([[0.0], b.logc[ci]])
-                    hist["msg_ls"][e] += -(llm[s_ep[ci]] - logsumexp(llm))
+                    logmsg = np.concatenate([[0.0], b.logc[ci]])
+                    hist["msg_ls"][e] += -(logmsg[s_ep[ci]] - logsumexp(logmsg))
                     hist["msg_n"][e] += 1
                 if p_loss > 0 and rng_loss.random() < p_loss:
                     continue
