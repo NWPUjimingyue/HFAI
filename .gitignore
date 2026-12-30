@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+data/raw/
+data/ais_pool.pkl
+sitl/worlds/
+*.tmp
+sitl/logs/
+sitl/render/meshes/
+sitl/render/frames/
+sitl/render/illus.sdf
+sitl/render/*.log
+results/queue.log
+results/*.tmp

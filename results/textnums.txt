@@ -1,0 +1,220 @@
+== Table 4 (40 paired runs, mean +- 95% CI; dagger: Holm-adjusted Wilcoxon p<0.05 vs HFAI)
+  Miss (%)       Ship=64.05±3.96+  MS=54.91±3.49+  IG-SM=39.76±3.33  HomFI=51.76±4.06+  DEC=39.92±3.11  CEN=38.17±3.09  TRK-A=43.36±2.8+  TRK=26.1±4.66+  HFAI=39.75±2.85
+  FA (%)         Ship=1.3±0.222+  MS=1.546±0.238  IG-SM=1.606±0.221  HomFI=1.668±0.237  DEC=1.429±0.225  CEN=1.452±0.235  TRK-A=2.572±0.402+  TRK=2.403±0.331+  HFAI=1.5±0.254
+  ID (%)         Ship=67.93±5.47+  MS=80.45±4.7  IG-SM=80.76±4.25  HomFI=75.15±4.51+  DEC=81.74±4.23  CEN=84.08±4.12  TRK-A=81.57±3.61  TRK=72.44±4.72+  HFAI=82.19±3.91
+  TTI (min)      Ship=8.902±1.39+  MS=6.381±0.761  IG-SM=7.223±1.01+  HomFI=7.688±1.17+  DEC=6.098±0.813  CEN=6.128±0.812  TRK-A=6.955±0.988  TRK=8.151±1.28+  HFAI=6.313±0.824
+  LL             Ship=0.4773±0.0396+  MS=0.4496±0.0374+  IG-SM=0.4307±0.0412  HomFI=0.4409±0.0388+  DEC=0.424±0.0389  CEN=0.4159±0.0406  TRK-A=0.4744±0.0403+  TRK=0.3634±0.0321+  HFAI=0.4237±0.0381
+  LL_int         Ship=2.323±0.161+  MS=2.012±0.163+  IG-SM=1.616±0.162  HomFI=1.956±0.177+  DEC=1.658±0.169  CEN=1.534±0.146  TRK-A=1.599±0.129  TRK=0.9321±0.177+  HFAI=1.625±0.149
+  Link (B)       Ship=0±0  MS=566±0+  IG-SM=577±2.39  HomFI=1.782e+05±4.08e+03+  DEC=568.3±2.66+  CEN=59.95±0.323+  TRK-A=58.14±0.243+  TRK=58.13±0.229+  HFAI=574.8±3.16
+  Ship CPU (ms)  Ship=0.5859±0.0392+  MS=1.45±0.0586+  IG-SM=5.85±0.383+  HomFI=14.45±0.434+  DEC=5.975±0.325+  CEN=422.9±13.5+  TRK-A=370±17.5+  TRK=343.2±3.84+  HFAI=4.501±0.063
+== 5.2 translation (model-consistent world)
+  fig3a omega: n=2400 max=1.67e-15 median=8.67e-18
+  fig3a omega_ack: n=2400 max=2.11e-15 median=2.78e-17
+  fig3a omega_noack: n=2400 max=0.51 median=0.000427
+  fig3a w0: n=2400 max=0.691 median=0.000878
+  fig3a w1: n=2400 max=0.752 median=0.00302
+  log-loss true state: tracks 0.170, reset 0.177, Wilcoxon p=7.5e-20, n=2400
+  fig3b towards0: cases(theta<1)=47100 over 2357 cell-epochs, all below bound=True, max ratio=0.109, slope(theta<0.05)=2.12
+  fig3b towards1: cases(theta<1)=43240 over 2357 cell-epochs, all below bound=True, max ratio=0.00327, slope(theta<0.05)=2.97
+  product vs pooled overlap 0.0: pooled 0.4224 product 0.4320 rise 2.3% p=3.9e-86 n=2000
+  product vs pooled overlap 0.2: pooled 0.4040 product 0.4188 rise 3.7% p=3.7e-67 n=2000
+  product vs pooled overlap 0.4: pooled 0.4078 product 0.4172 rise 2.3% p=2.8e-06 n=2000
+  product vs pooled overlap 0.6: pooled 0.3777 product 0.3893 rise 3.1% p=3.3e-53 n=2000
+  product vs pooled overlap 0.8: pooled 0.3799 product 0.4037 rise 6.3% p=9.9e-70 n=2000
+  product vs pooled overlap 1.0: pooled 0.5060 product 0.5904 rise 16.7% p=3.9e-46 n=2000
+  TC overlap 0 cells: TC=0.245 MC mean log-ratio=-0.245 +- 0.006
+  TC overlap 1 cells: TC=0.565 MC mean log-ratio=-0.555 +- 0.011
+  TC overlap 2 cells: TC=0.921 MC mean log-ratio=-0.925 +- 0.014
+  TC overlap 3 cells: TC=1.290 MC mean log-ratio=-1.291 +- 0.015
+  exits eps=0.1: excess=0.0009 bound=0.0209 ratio=4.5%
+  exits eps=0.2: excess=0.0037 bound=0.0426 ratio=8.8%
+  exits eps=0.3: excess=0.0076 bound=0.0574 ratio=13.2%
+  exits eps=0.4: excess=0.0121 bound=0.0760 ratio=15.9%
+  exits eps=0.5: excess=0.0192 bound=0.0941 ratio=20.4%
+  reset: excess=0.00282 bound=0.12750 ratio=2.2% (n=200)
+  carry: excess=0.00246 bound=0.00935 ratio=26.3% (n=200)
+  noack: excess=0.00181 bound=0.05237 ratio=3.5% (n=82)
+  realistic world: contacts changing cell within an epoch 21.7% (merchant, suspicious, air 18.2, 25.2, 27.4%), occupied cells with >1 contact 9.5%, mixed 6.0%
+  closed form vs MC with false alarms: n=60 mean excess 14.1%, Pearson 0.984, Spearman 0.982
+  greedy/optimum: n=1200 mean 99.7% min 83.7%; with beta=0.25 mean 99.6% min 82.5%
+  fig4b empty: n=108 mean I(s;o)=0.124 mean nuisance=0.529 max nuisance=1.47
+  fig4b known: n=108 mean I(s;o)=0.112 mean nuisance=1.823 max nuisance=2.47
+  fig4b uncertain: n=108 mean I(s;o)=0.246 mean nuisance=1.019 max nuisance=1.67
+  fig4b correlation over 324 footprints: 0.015
+== 5.2 message size and computation
+  K=4 |L|=16: HFAI: 555 B, uav 8.1 ms, ship 5.7 ms; HomFI: 37884 B, uav 6.2 ms, ship 8.4 ms; CEN: 42 B, uav 0.0 ms, ship 154.7 ms;
+  K=6 |L|=36: HFAI: 578 B, uav 17.0 ms, ship 4.9 ms; HomFI: 176460 B, uav 15.2 ms, ship 13.1 ms; CEN: 61 B, uav 0.0 ms, ship 376.2 ms;
+  K=8 |L|=64: HFAI: 604 B, uav 31.1 ms, ship 4.7 ms; HomFI: 470527 B, uav 37.2 ms, ship 26.5 ms; CEN: 79 B, uav 0.0 ms, ship 649.3 ms;
+  K=10 |L|=100: HFAI: 596 B, uav 54.2 ms, ship 4.5 ms; HomFI: 880367 B, uav 56.4 ms, ship 38.7 ms; CEN: 97 B, uav 0.0 ms, ship 1170.0 ms;
+  K=12 |L|=144: HFAI: 606 B, uav 96.6 ms, ship 4.8 ms; HomFI: 1637235 B, uav 95.3 ms, ship 62.4 ms; CEN: 116 B, uav 0.0 ms, ship 1891.4 ms;
+  log-log slope of link load in |L| for HFAI: 0.04
+  log-log slope of link load in |L| for HomFI: 1.70
+  log-log slope of link load in |L| for CEN: 0.46
+  nominal HFAI link load 575 B per epoch = 77 bit/s
+== 5.3 planning
+  HFAI vs ship alone LL_int -30.1%
+  miss: ship 64.0 HFAI 39.7
+  FA: ship 1.3 HFAI 1.5
+  ID: ship 67.9 HFAI 82.2
+  TTI: ship 8.9 HFAI 6.3
+  KM HFAI: 50% at 5.0 min, 80% at 14.0 min, at 30 min 99%
+  KM CEN: 50% at 5.0 min, 80% at 13.0 min, at 30 min 99%
+  KM IG-SM: 50% at 6.0 min, 80% at 16.0 min, at 30 min 95%
+  KM HomFI: 50% at 7.0 min, 80% at 21.0 min, at 30 min 94%
+  KM MS: 50% at 6.0 min, 80% at 13.0 min, at 30 min 94%
+  KM Ship: 50% at 10.0 min, 80% at 30.0 min, at 30 min 81%
+  KM DEC: 50% at 5.0 min, 80% at 13.0 min, at 30 min 98%
+  HFAI vs Ship LL: -11.2% (Holm p=2.9e-11, ES=-2.12)
+  HFAI vs Ship LLint: -30.1% (Holm p=2.9e-11, ES=-1.79)
+  HFAI vs MS LL: -5.8% (Holm p=1.8e-06, ES=-1.04)
+  HFAI vs MS LLint: -19.3% (Holm p=5.4e-07, ES=-0.82)
+  HFAI vs IG-SM LL: -1.6% (Holm p=0.62, ES=-0.31)
+  HFAI vs IG-SM LLint: +0.5% (Holm p=1, ES=0.02)
+  HFAI vs HomFI LL: -3.9% (Holm p=0.0036, ES=-0.64)
+  HFAI vs HomFI LLint: -16.9% (Holm p=3.1e-06, ES=-0.97)
+  HFAI vs DEC LL: -0.1% (Holm p=1, ES=-0.02)
+  HFAI vs DEC LLint: -2.0% (Holm p=1, ES=-0.12)
+  HFAI vs CEN LL: +1.9% (Holm p=0.18, ES=0.34)
+  HFAI vs CEN LLint: +5.9% (Holm p=0.98, ES=0.21)
+  HFAI vs TRK-A LL: -10.7% (Holm p=5.1e-11, ES=-2.09)
+  HFAI vs TRK-A LLint: +1.6% (Holm p=1, ES=0.11)
+  HFAI vs TRK LL: +16.6% (Holm p=1e-07, ES=1.15)
+  HFAI vs TRK LLint: +74.3% (Holm p=5.4e-07, ES=1.15)
+  ID Ship: 67.9 vs HFAI 82.2 p=8.1e-06
+  ID MS: 80.4 vs HFAI 82.2 p=0.21
+  ID IG-SM: 80.8 vs HFAI 82.2 p=0.21
+  ID HomFI: 75.1 vs HFAI 82.2 p=0.00051
+  ID DEC: 81.7 vs HFAI 82.2 p=0.59
+  ID CEN: 84.1 vs HFAI 82.2 p=0.17
+  ID TRK-A: 81.6 vs HFAI 82.2 p=0.44
+  ID TRK: 72.4 vs HFAI 82.2 p=3e-05
+  200 runs IG-SM vs HFAI LLint: +1.3% 90% [-1.7,4.3] p=0.11 n=200
+  200 runs IG-SM vs HFAI LL: +2.2% 90% [1.5,2.9] p=1.8e-06 n=200
+  200 runs IG-SM vs HFAI miss: +3.3% 90% [0.8,5.8] p=0.02 n=200
+  200 runs CEN vs HFAI LLint: -1.3% 90% [-3.7,1.2] p=0.3 n=200
+  200 runs CEN vs HFAI LL: -0.9% 90% [-1.5,-0.4] p=0.0096 n=200
+  200 runs CEN vs HFAI miss: -2.8% 90% [-5.0,-0.6] p=0.012 n=200
+  200 runs HFAI-R vs HFAI LLint: +3.3% 90% [0.4,6.2] p=0.0022 n=200
+  200 runs HFAI-R vs HFAI LL: +0.4% 90% [-0.2,1.0] p=0.095 n=200
+  200 runs HFAI-R vs HFAI miss: +3.2% 90% [0.8,5.5] p=0.0024 n=200
+  ship CPU CEN/HFAI = 94; UAV CPU DEC/HFAI = 37
+  DEC vs HFAI LL_int +2.0% p=0.42
+  near HFAI: within 500 m 17%, of which identified 88%, steps >4.5 km 63%
+  near IG-SM: within 500 m 31%, of which identified 93%, steps >4.5 km 64%
+  near CEN: within 500 m 15%, of which identified 87%, steps >4.5 km 65%
+  near DEC: within 500 m 18%, of which identified 89%, steps >4.5 km 64%
+  near MS: within 500 m 7%, of which identified 85%, steps >4.5 km 52%
+  near HomFI: within 500 m 70%, of which identified 97%, steps >4.5 km 42%
+  identification-limited (40 runs):
+    HFAI vs ship -12.9%
+    HomFI vs HFAI +11.4% p=0.00021
+    HFAI-T vs HFAI +10.5% p=0.0022
+== 5.4 learning (30 runs per configuration)
+  model expert-learn: TV start 0.174, after flights 1,4,8: 0.146 0.091 0.069
+  model flat: TV start 0.217, after flights 1,4,8: 0.177 0.098 0.071
+  model category log-loss expert vs true: +302.0% p=1.9e-09; LL_int +4.1%
+  model category log-loss expert-learn vs expert: -71.6% p=1.9e-09; LL_int -3.9%
+  model category log-loss flat vs expert: -70.1% p=1.9e-09; LL_int -2.0%
+  model learning statistic adds 107 B per epoch on average
+  real expert-learn: TV start 0.188, after flights 1,4,8: 0.157 0.107 0.096
+  real flat: TV start 0.207, after flights 1,4,8: 0.179 0.133 0.116
+  real category log-loss expert vs true: +109.0% p=1.9e-09; LL_int +6.9%
+  real category log-loss expert-learn vs expert: -49.3% p=1.9e-09; LL_int -8.0%
+  real category log-loss flat vs expert: -45.7% p=1.9e-09; LL_int -6.8%
+  real learning statistic adds 142 B per epoch on average
+  spoof expert-learn: TV start 0.188, after flights 1,4,8: 0.172 0.111 0.098
+  spoof flat: TV start 0.207, after flights 1,4,8: 0.182 0.131 0.115
+  spoof category log-loss expert vs true: +121.3% p=1.9e-09; LL_int +5.6%
+  spoof category log-loss expert-learn vs expert: -49.6% p=1.9e-09; LL_int -8.6%
+  spoof category log-loss flat vs expert: -50.9% p=1.9e-09; LL_int -10.3%
+  spoof learning statistic adds 139 B per epoch on average
+  BMR model expert-learn: {'flight1': {'min': 2.8, 'mean': 8.7, 'share_gt3': 0.9666666666666667}, 'flight8': {'min': 9.1, 'mean': 10.3, 'share_gt3': 1.0}}
+  BMR model flat: {'flight1': {'min': 8.9, 'mean': 10.8, 'share_gt3': 1.0}, 'flight8': {'min': 10.5, 'mean': 11.1, 'share_gt3': 1.0}}
+  BMR real expert-learn: {'flight1': {'min': 5.8, 'mean': 10.3, 'share_gt3': 1.0}, 'flight8': {'min': 10.6, 'mean': 11.5, 'share_gt3': 1.0}}
+  BMR real flat: {'flight1': {'min': 7.6, 'mean': 11.3, 'share_gt3': 1.0}, 'flight8': {'min': 11.3, 'mean': 11.8, 'share_gt3': 1.0}}
+== 5.5 scaling, loss, variants
+  fleet HFAI: reduction of LL_int vs ship alone for N=1..5: 13.0%, 20.6%, 29.8%, 31.7%, 38.3%
+  fleet IG-SM: reduction of LL_int vs ship alone for N=1..5: 10.0%, 22.5%, 29.0%, 34.6%, 42.3%
+  fleet HomFI: reduction of LL_int vs ship alone for N=1..5: 5.8%, 9.9%, 14.5%, 22.0%, 27.0%
+  fleet MS: reduction of LL_int vs ship alone for N=1..5: 5.1%, 8.5%, 12.8%, 18.8%, 22.8%
+  uplink loss 0.0: reduction 29.8%
+  uplink loss 0.2: reduction 24.8%
+  uplink loss 0.4: reduction 20.9%
+  uplink loss 0.6: reduction 15.6%
+  uplink loss 0.8: reduction 7.1%
+  downlink 0.0 HFAI-PS vs HFAI LL: +24.9% p=1.9e-09
+  downlink 0.0 HFAI-PS vs HFAI LLint: +57.9% p=5.6e-09
+  downlink 0.0 CF vs HFAI LL: -0.0% p=0.14
+  downlink 0.0 CF vs HFAI LLint: +0.0% p=0.89
+  downlink 0.0 CF-ACK vs HFAI LL: -0.0% p=0.14
+  downlink 0.0 CF-ACK vs HFAI LLint: +0.0% p=0.89
+  downlink 0.2 HFAI-PS vs HFAI LL: +31.3% p=1.9e-09
+  downlink 0.2 HFAI-PS vs HFAI LLint: +51.5% p=1.9e-08
+  downlink 0.2 CF vs HFAI LL: +8.6% p=2.3e-06
+  downlink 0.2 CF vs HFAI LLint: +9.8% p=0.0093
+  downlink 0.2 CF-ACK vs HFAI LL: +0.0% p=0.89
+  downlink 0.2 CF-ACK vs HFAI LLint: +0.0% p=0.32
+  downlink 0.4 HFAI-PS vs HFAI LL: +35.0% p=3.7e-09
+  downlink 0.4 HFAI-PS vs HFAI LLint: +45.1% p=2.6e-07
+  downlink 0.4 CF vs HFAI LL: +12.0% p=3.1e-07
+  downlink 0.4 CF vs HFAI LLint: +4.8% p=0.23
+  downlink 0.4 CF-ACK vs HFAI LL: +0.0% p=0.22
+  downlink 0.4 CF-ACK vs HFAI LLint: +0.0% p=0.083
+  downlink 0.6 HFAI-PS vs HFAI LL: +42.0% p=1.9e-09
+  downlink 0.6 HFAI-PS vs HFAI LLint: +50.1% p=1.3e-08
+  downlink 0.6 CF vs HFAI LL: +23.1% p=1.9e-09
+  downlink 0.6 CF vs HFAI LLint: +12.7% p=0.001
+  downlink 0.6 CF-ACK vs HFAI LL: +0.0% p=0.65
+  downlink 0.6 CF-ACK vs HFAI LLint: +0.0% p=0.074
+  variant HFAI-R LLint: +6.3% Holm p=0.069
+  variant HFAI-R miss: +6.4% Holm p=0.069
+  variant HFAI-T LLint: +34.5% Holm p=2.4e-08
+  variant HFAI-T miss: +50.2% Holm p=3.6e-11
+  variant HFAI-U LLint: -0.5% Holm p=0.81
+  variant HFAI-U miss: +4.4% Holm p=0.15
+  variant HFAI-NP LLint: +7.7% Holm p=0.13
+  variant HFAI-NP miss: +7.5% Holm p=0.069
+  variant HFAI-PS LLint: +49.5% Holm p=5.4e-08
+  variant HFAI-PS miss: +11.7% Holm p=0.0091
+  eta=0.1 LL_int -4.1% p=0.16
+  eta=0.3 LL_int +9.8% p=0.0032
+  eta=1.0 LL_int +18.9% p=0.0026
+  rho=1 LL_int +0.9% p=0.89
+  perturbation exec: MS: change +2.5% (p=0.42), reduction vs ship 12.8%->10.7%; IG-SM: change +8.7% (p=0.07), reduction vs ship 29.0%->22.9%; HomFI: change +0.9% (p=0.58), reduction vs ship 14.5%->13.8%; CEN: change +9.5% (p=0.067), reduction vs ship 33.5%->27.2%; HFAI: change +6.5% (p=0.084), reduction vs ship 29.8%->25.2%
+  perturbation pd: MS: change +2.8% (p=0.00095), reduction vs ship 12.8%->10.4%; IG-SM: change +8.5% (p=0.0019), reduction vs ship 29.0%->23.0%; HomFI: change +2.6% (p=0.18), reduction vs ship 14.5%->12.3%; CEN: change +13.5% (p=0.0047), reduction vs ship 33.5%->24.5%; HFAI: change +5.4% (p=0.21), reduction vs ship 29.8%->26.0%
+  perturbation label: MS: change +0.5% (p=0.61), reduction vs ship 12.8%->12.4%; IG-SM: change +3.1% (p=0.36), reduction vs ship 29.0%->26.9%; HomFI: change -0.6% (p=0.64), reduction vs ship 14.5%->15.1%; CEN: change +7.8% (p=0.07), reduction vs ship 33.5%->28.3%; HFAI: change +3.1% (p=0.11), reduction vs ship 29.8%->27.6%
+== 5.6 maritime (40 runs)
+  v5: HFAI miss 42.0% FA 1.5% up-loss 0%; red vs ship 28.7% (ship miss 67.8%); MS LLint +21.5% (p=2.4e-05); MS miss +37.9% (p=1.4e-07); IG-SM LLint -1.5% (p=0.94); IG-SM miss +2.3% (p=0.94)
+  v10: HFAI miss 41.9% FA 1.4% up-loss 0%; red vs ship 32.0% (ship miss 68.1%); MS LLint +24.7% (p=1.5e-05); MS miss +37.9% (p=1.4e-10); IG-SM LLint +9.8% (p=0.056); IG-SM miss +8.0% (p=0.056)
+  v15: HFAI miss 43.2% FA 1.4% up-loss 0%; red vs ship 28.4% (ship miss 68.7%); MS LLint +22.3% (p=3.8e-06); MS miss +35.9% (p=2.1e-07); IG-SM LLint +2.2% (p=0.23); IG-SM miss +4.6% (p=0.076)
+  seaM: HFAI miss 45.4% FA 1.3% up-loss 0%; red vs ship 25.7% (ship miss 68.3%); MS LLint +18.1% (p=6.3e-08); MS miss +30.7% (p=1.1e-07); IG-SM LLint -0.6% (p=0.39); IG-SM miss +4.0% (p=0.25)
+  seaR: HFAI miss 52.5% FA 1.1% up-loss 0%; red vs ship 18.3% (ship miss 71.5%); MS LLint +8.8% (p=0.0015); MS miss +22.0% (p=2.5e-07); IG-SM LLint -4.9% (p=0.51); IG-SM miss -0.8% (p=0.51)
+  seaRmis: HFAI miss 50.7% FA 3.7% up-loss 0%; LL vs models of the rough sea +17.9% p=1.8e-12
+  d12: HFAI miss 40.1% FA 1.5% up-loss 5%; red vs ship 31.5% (ship miss 64.0%); CEN LLint +0.8% (p=1); CEN miss -1.0% (p=1); CEN red vs ship 31.0%
+  d8: HFAI miss 44.3% FA 1.4% up-loss 19%; red vs ship 23.0% (ship miss 64.0%); CEN LLint -3.2% (p=0.54); CEN miss -1.9% (p=0.54); CEN red vs ship 25.5%
+  d5: HFAI miss 52.6% FA 1.4% up-loss 49%; red vs ship 14.6% (ship miss 64.0%); CEN LLint +1.1% (p=0.65); CEN miss +0.8% (p=0.44); CEN red vs ship 13.6%
+  all: HFAI miss 52.4% FA 1.3% up-loss 21%; red vs ship 22.2% (ship miss 72.0%); MS LLint +14.6% (p=4.5e-05); MS miss +23.7% (p=2.9e-11); IG-SM LLint -0.1% (p=1); IG-SM miss +1.6% (p=1); HomFI LLint +11.6% (p=0.0014); HomFI miss +14.6% (p=5.8e-05); CEN LLint -0.8% (p=1); CEN miss -0.6% (p=1); CEN red vs ship 22.8%
+== 5.7 AIS-driven world (40 runs)
+  HFAI vs ship LL_int -32.0%, miss ship 63.5% -> HFAI 39.5%
+  MS LLint +25.7% Holm p=4.3e-07
+  MS miss +37.1% Holm p=2.2e-11
+  IG-SM LLint -2.1% Holm p=1
+  IG-SM miss -1.1% Holm p=1
+  HomFI LLint +0.6% Holm p=1
+  HomFI miss +5.2% Holm p=1
+  DEC LLint +2.1% Holm p=1
+  DEC miss -2.9% Holm p=1
+  CEN LLint +2.1% Holm p=1
+  CEN miss -1.0% Holm p=1
+  TRK-A LLint -1.1% Holm p=1
+  TRK-A miss +7.1% Holm p=0.14
+  HFAI-R LL_int +2.7% p=0.27
+  fig5a Ship: p5 1.527 median 2.325 p95 3.033 mean 2.284
+  fig5a MS: p5 1.237 median 1.923 p95 3.141 mean 1.953
+  fig5a IG-SM: p5 0.732 median 1.555 p95 2.122 mean 1.520
+  fig5a HomFI: p5 0.614 median 1.604 p95 2.474 mean 1.563
+  fig5a DEC: p5 0.892 median 1.574 p95 2.198 mean 1.586
+  fig5a CEN: p5 0.796 median 1.582 p95 2.502 mean 1.586
+  fig5a TRK-A: p5 0.900 median 1.540 p95 2.189 mean 1.537
+  fig5a HFAI: p5 0.989 median 1.526 p95 2.116 mean 1.554
+  fig5a HFAI-R: p5 0.984 median 1.573 p95 2.395 mean 1.596

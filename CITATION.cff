@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "HFAI: heterogeneous federated active inference for ship-UAV maritime surveillance"
+authors:
+  - family-names: Ji
+    given-names: Mingyue
+  - family-names: Zhao
+    given-names: Dan
+  - family-names: Pan
+    given-names: Quan
+license: MIT
+repository-code: "https://github.com/NWPUjimingyue/HFAI"
+preferred-citation:
+  type: article
+  title: "Heterogeneous federated active inference for ship-UAV maritime surveillance"
+  authors:
+    - family-names: Ji
+      given-names: Mingyue
+    - family-names: Zhao
+      given-names: Dan
+    - family-names: Pan
+      given-names: Quan
+  journal: "Ocean Engineering"
+  status: submitted
